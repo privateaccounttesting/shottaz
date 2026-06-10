@@ -1,0 +1,15 @@
+{
+  "name": "shottaz",
+  "version": "1.0.0",
+  "description": "Telegraph.ph clone with Telegram Instant View support",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.28.4"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.x"
+  }
+}
